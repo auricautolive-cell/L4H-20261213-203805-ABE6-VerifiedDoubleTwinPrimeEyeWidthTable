@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "五与二百四十五均作为闭端点并明确列出，较小中心十万不在枚举范围内。",
+      "clause": "source-1",
+      "conclusion": "完整等价式既证明列表中的每个宽度有见证，也排除同一闭区间中所有表外宽度。",
+      "definitions": "定义保持全部对角与素邻点条件，右侧的有限列表逐项复制源版五十个宽度。",
+      "dependencies": "有限验证用素数筛和两个中心偏移。Lean 的陈述只依赖 Mathlib 自然数素性和列表成员关系。",
+      "hypotheses": "较小中心严格小于十万。由自然数素性自动排除最小候选邻点不足二的输入。",
+      "nonvacuity": "独立筛选复现五十项。首先是宽度五、中心十二与十八，各邻点均为素数。",
+      "quantifiers": "对每个五至二百四十五的自然数宽度检查一次，存在量词遍及两个中心且使用严格上界。",
+      "scope_and_credit": "原版第二至四行给出列表，第十二行给出中心范围。上界来自列出的最后一个宽度。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "有限列表的存在目标和坐标验证分别是合取项。对每个坐标，两种偏移中有一个精确吻合。",
+      "clause": "source-2",
+      "conclusion": "三个补充坐标分别是十九宽度的四十二与六十、二十五宽度的二千零八十八与二千一百一十二、二十九宽度的四十二与七十二。",
+      "definitions": "每组三元组直接传给共享双眼谓词，检验两个中心的各四个邻点。",
+      "dependencies": "素性逐个检验到各数平方根，八个邻点去重后在各个样例上有六项。",
+      "hypotheses": "例子不使用大中心门槛，尤其十三宽度的最小邻点为五，符合原版例外的条件。",
+      "nonvacuity": "对二十五宽度，中间四个小距离邻点均素，外侧两项分别为二千零六十三和二千一百三十七。",
+      "quantifiers": "六个表中三元组是固定常数，没有把原文中心位置换成只要求存在某个位置。",
+      "scope_and_credit": "第十五至十七行的六组坐标完整出现。第三十八行另给三十一宽度的坐标，也被纳入。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7c3dccffb28805537c8c3d63e7517f8c3485a0879852b1e39ba3ba8b34a8df43",
+  "repository": "lean4human/L4H-20261213-203805-ABE6-VerifiedDoubleTwinPrimeEyeWidthTable",
+  "reviewer_operation": "site-review-9S1Ch7-sTtKURDwyEFAbOZSTNizv2ItOZg28ThQiQAc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第二至四行的五十个值全部与封闭区间内的独立筛选一致。第十五至十七行六组坐标和第三十八行额外一组均出现在 Lean 合取中。两种对角偏移逐项校验。 已核对固定版的原句、上下文以及该条发布稿件和 Lean 的对应关系。",
+  "source_digest": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa",
+  "target_id": "proposition"
+}

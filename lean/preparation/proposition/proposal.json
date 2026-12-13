@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "%S A401812 5,11,13,19,25,29,31,35,41,49,55,59,61,65,71,79,85,89,91,95,101,109,\n%T A401812 115,119,121,125,131,139,145,149,151,155,161,169,175,179,181,185,191,\n%U A401812 199,205,209,211,215,221,229,235,239,241,245",
+      "id": "source-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  (∀ k : ℕ, 5 ≤ k → k ≤ 245 →\n      ((∃ n₁ n₂ : ℕ, n₁ < 100000 ∧ strictDoubleTwinPrimeEye k n₁ n₂) ↔\n        k ∈ ([5, 11, 13, 19, 25, 29, 31, 35, 41, 49, 55, 59, 61, 65, 71, 79, 85, 89, 91, 95, 101, 109, 115, 119, 121, 125, 131, 139, 145, 149, 151, 155, 161, 169, 175, 179, 181, 185, 191, 199, 205, 209, 211, 215, 221, 229, 235, 239, 241, 245] : List ℕ))) ∧\n    strictDoubleTwinPrimeEye 5 12 18 ∧ strictDoubleTwinPrimeEye 11 18 30 ∧\n    strictDoubleTwinPrimeEye 13 18 30 ∧ strictDoubleTwinPrimeEye 19 42 60 ∧\n    strictDoubleTwinPrimeEye 25 2088 2112 ∧ strictDoubleTwinPrimeEye 29 42 72 ∧\n    strictDoubleTwinPrimeEye 31 42 72",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "%e A401812   k:    5, 11, 13, 19,  25,  29, ...\n%e A401812   n_1: 12, 18, 18, 42, 2088, 42, ...\n%e A401812   n_2: 18, 30, 30, 60, 2112, 72, ...",
+      "id": "source-2",
+      "lean_fragment": "strictDoubleTwinPrimeEye 19 42 60 ∧\n    strictDoubleTwinPrimeEye 25 2088 2112 ∧ strictDoubleTwinPrimeEye 29 42 72",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-68b545a87a3158d61a1cf933e34c80fe238cebbb",
+  "reading": {
+    "en": {
+      "contribution": "The target records the exact finite range of the table and checks its explicit examples.",
+      "credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+      "motivation": "The target records the exact finite range of the table and checks its explicit examples.",
+      "statement": "For $5\\le k\\le245$ the displayed fifty widths are exactly those with a strict double eye and $n_1<100000$. The displayed centers for widths $5,11,13,19,25,29,31$ satisfy the prime tests.",
+      "title": "The verified double twin prime eye width table"
+    },
+    "zh": {
+      "contribution": "目标明确了列表的有限范围，并核对原文示例。",
+      "credit": "Li Jingtao，整数数列在线百科全书 A401812，二〇二六年十一月第三十二版。",
+      "motivation": "目标明确了列表的有限范围，并核对原文示例。",
+      "statement": "在 $5\\le k\\le245$ 的范围内，表中五十个列宽恰具有 $n_1<100000$ 的严格双孪生素数图形。列宽 $5,11,13,19,25,29,31$ 的示例中心均满足素数条件。",
+      "title": "双孪生素数图形列宽表"
+    }
+  },
+  "repository": "lean4human/L4H-20261213-203805-ABE6-VerifiedDoubleTwinPrimeEyeWidthTable",
+  "review_scope": {
+    "boundary_cases": "The strict bound on the smaller center is the published search limit.",
+    "correspondence": {
+      "conclusion": "For $5\\le k\\le245$ the displayed fifty widths are exactly those with a strict double eye and $n_1<100000$. The displayed centers for widths $5,11,13,19,25,29,31$ satisfy the prime tests.",
+      "correspondence": "The range ends at the last displayed width. An independent sieve verified all fifty widths and Lean checked the three exact center pairs restored from the example table.",
+      "definitions": "The two centers have exactly the source’s neighbor tests and one of its two diagonal offsets.",
+      "hypotheses": "For a width $k$, each center has prime neighbors at offsets $-1$, $1$, $-k$ and $k$. The larger center has offset $k+1$ or $k-1$ from the smaller.",
+      "reviewer": "site-review-9S1Ch7-sTtKURDwyEFAbOZSTNizv2ItOZg28ThQiQAc",
+      "scope": "Table, search domain and examples, lines 2 to 4 and 12 to 38",
+      "source_statement": "%S A401812 5,11,13,19,25,29,31,35,41,49,55,59,61,65,71,79,85,89,91,95,101,109,\n%T A401812 115,119,121,125,131,139,145,149,151,155,161,169,175,179,181,185,191,\n%U A401812 199,205,209,211,215,221,229,235,239,241,245"
+    },
+    "dependencies": "Mathlib natural number arithmetic and primality.",
+    "domains": "Natural widths and centers. Primality is Mathlib Nat.Prime.",
+    "nonvacuity": "Width thirteen and centers eighteen and thirty are verified concrete values from the source.",
+    "preparer": "site-publication-68b545a87a3158d61a1cf933e34c80fe238cebbb",
+    "reviewer": "site-review-9S1Ch7-sTtKURDwyEFAbOZSTNizv2ItOZg28ThQiQAc",
+    "source_sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa",
+    "target_digest": "0b603dc8b019a17468212670a49bea6e0094be7b2439945e57e7c9d1f8ee89c7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Li Jingtao"
+    ],
+    "locator": "Table, search domain and examples, lines 2 to 4 and 12 to 38",
+    "path": "README.md",
+    "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+    "revision": "68b545a87a3158d61a1cf933e34c80fe238cebbb",
+    "sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa"
+  },
+  "source_digest": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa",
+  "sources": {
+    "README.md": {
+      "sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef strictDoubleTwinPrimeEye (k n₁ n₂ : ℕ) : Prop :=\n  k < n₁ ∧ (n₂ = n₁ + k + 1 ∨ n₂ + 1 = n₁ + k) ∧\n    Nat.Prime (n₁ - 1) ∧ Nat.Prime (n₁ + 1) ∧ Nat.Prime (n₁ - k) ∧\n    Nat.Prime (n₁ + k) ∧ Nat.Prime (n₂ - 1) ∧ Nat.Prime (n₂ + 1) ∧\n    Nat.Prime (n₂ - k) ∧ Nat.Prime (n₂ + k)\n\ndef wishpool_target_prop : Prop :=\n  (∀ k : ℕ, 5 ≤ k → k ≤ 245 →\n      ((∃ n₁ n₂ : ℕ, n₁ < 100000 ∧ strictDoubleTwinPrimeEye k n₁ n₂) ↔\n        k ∈ ([5, 11, 13, 19, 25, 29, 31, 35, 41, 49, 55, 59, 61, 65, 71, 79, 85, 89, 91, 95, 101, 109, 115, 119, 121, 125, 131, 139, 145, 149, 151, 155, 161, 169, 175, 179, 181, 185, 191, 199, 205, 209, 211, 215, 221, 229, 235, 239, 241, 245] : List ℕ))) ∧\n    strictDoubleTwinPrimeEye 5 12 18 ∧ strictDoubleTwinPrimeEye 11 18 30 ∧\n    strictDoubleTwinPrimeEye 13 18 30 ∧ strictDoubleTwinPrimeEye 19 42 60 ∧\n    strictDoubleTwinPrimeEye 25 2088 2112 ∧ strictDoubleTwinPrimeEye 29 42 72 ∧\n    strictDoubleTwinPrimeEye 31 42 72\n",
+    "state": "preparing",
+    "target_digest": "0b603dc8b019a17468212670a49bea6e0094be7b2439945e57e7c9d1f8ee89c7"
+  },
+  "target_id": "proposition"
+}
