@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-203805-ABE6-VerifiedDoubleTwinPrimeEyeWidthTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0b603dc8b019a17468212670a49bea6e0094be7b2439945e57e7c9d1f8ee89c7",
+      "source": {
+        "revision": "68b545a87a3158d61a1cf933e34c80fe238cebbb",
+        "path": "README.md",
+        "sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa",
+        "authors": [
+          "Li Jingtao"
+        ],
+        "locator": "Table, search domain and examples, lines 2 to 4 and 12 to 38",
+        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $5\\le k\\le245$ the displayed fifty widths are exactly those with a strict double eye and $n_1<100000$. The displayed centers for widths $5,11,13,19,25,29,31$ satisfy the prime tests.",
+          "title": "The verified double twin prime eye width table",
+          "value": "The target records the exact finite range of the table and checks its explicit examples."
+        },
+        "zh": {
+          "statement": "在 $5\\le k\\le245$ 的范围内，表中五十个列宽恰具有 $n_1<100000$ 的严格双孪生素数图形。列宽 $5,11,13,19,25,29,31$ 的示例中心均满足素数条件。",
+          "title": "双孪生素数图形列宽表",
+          "value": "目标明确了列表的有限范围，并核对原文示例。"
+        }
+      }
+    }
+  }
 }
