@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0b603dc8b019a17468212670a49bea6e0094be7b2439945e57e7c9d1f8ee89c7",
-      "source": {
-        "revision": "68b545a87a3158d61a1cf933e34c80fe238cebbb",
-        "path": "README.md",
-        "sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa",
-        "authors": [
-          "Li Jingtao"
-        ],
-        "locator": "Table, search domain and examples, lines 2 to 4 and 12 to 38",
-        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026."
-      },
       "reading": {
         "en": {
           "statement": "For $5\\le k\\le245$ the displayed fifty widths are exactly those with a strict double eye and $n_1<100000$. The displayed centers for widths $5,11,13,19,25,29,31$ satisfy the prime tests.",
@@ -35,7 +23,43 @@
           "title": "双孪生素数图形列宽表",
           "value": "目标明确了列表的有限范围，并核对原文示例。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The strict bound on the smaller center is the published search limit.",
+        "correspondence": {
+          "conclusion": "For $5\\le k\\le245$ the displayed fifty widths are exactly those with a strict double eye and $n_1<100000$. The displayed centers for widths $5,11,13,19,25,29,31$ satisfy the prime tests.",
+          "correspondence": "The range ends at the last displayed width. An independent sieve verified all fifty widths and Lean checked the three exact center pairs restored from the example table.",
+          "definitions": "The two centers have exactly the source’s neighbor tests and one of its two diagonal offsets.",
+          "hypotheses": "For a width $k$, each center has prime neighbors at offsets $-1$, $1$, $-k$ and $k$. The larger center has offset $k+1$ or $k-1$ from the smaller.",
+          "reviewer": "site-review-9S1Ch7-sTtKURDwyEFAbOZSTNizv2ItOZg28ThQiQAc",
+          "scope": "Table, search domain and examples, lines 2 to 4 and 12 to 38",
+          "source_statement": "%S A401812 5,11,13,19,25,29,31,35,41,49,55,59,61,65,71,79,85,89,91,95,101,109,\n%T A401812 115,119,121,125,131,139,145,149,151,155,161,169,175,179,181,185,191,\n%U A401812 199,205,209,211,215,221,229,235,239,241,245"
+        },
+        "dependencies": "Mathlib natural number arithmetic and primality.",
+        "domains": "Natural widths and centers. Primality is Mathlib Nat.Prime.",
+        "evidence": {
+          "audit_sha256": "5b93e105bc1503bdcd45151704c96018f624493433b9e15b47242219996c61d7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7c3dccffb28805537c8c3d63e7517f8c3485a0879852b1e39ba3ba8b34a8df43"
+        },
+        "nonvacuity": "Width thirteen and centers eighteen and thirty are verified concrete values from the source.",
+        "preparer": "site-publication-68b545a87a3158d61a1cf933e34c80fe238cebbb",
+        "reviewer": "site-review-9S1Ch7-sTtKURDwyEFAbOZSTNizv2ItOZg28ThQiQAc",
+        "source_sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa",
+        "target_digest": "0b603dc8b019a17468212670a49bea6e0094be7b2439945e57e7c9d1f8ee89c7"
+      },
+      "source": {
+        "authors": [
+          "Li Jingtao"
+        ],
+        "locator": "Table, search domain and examples, lines 2 to 4 and 12 to 38",
+        "path": "README.md",
+        "prior_credit": "Li Jingtao, OEIS A401812, revision thirty-two, November 2026.",
+        "revision": "68b545a87a3158d61a1cf933e34c80fe238cebbb",
+        "sha256": "8e078e480d48800a4737deb1bbb698ca01fda4a99b5ae6ba7c6add7540214efa"
+      },
+      "state": "ready",
+      "target_digest": "0b603dc8b019a17468212670a49bea6e0094be7b2439945e57e7c9d1f8ee89c7"
     }
   }
 }
